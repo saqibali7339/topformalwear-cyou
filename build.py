@@ -6,6 +6,7 @@ BRAND="Top Formal Wear"; DOMAIN="topformalwear.cyou"; BASE=f"https://{DOMAIN}"
 PINTEREST="https://www.pinterest.com/topformalwear/"; TAG="nidaparveen0b-20"; DATE="2026-12-21"; TODAY=datetime.date.today().isoformat()
 GA_ID=""  # GA4 measurement ID, set only from real GA UI (G-...)
 GSC_META=""  # Search Console HTML-tag verification content, set only from real GSC UI
+PINTEREST_VERIFY="a469bc2fb7273795f6e7b714ddb6bd7e"  # Pinterest domain claim for topformalwear.cyou, from Pinterest settings 2026-12-28
 def uns(pid,w=1200): return f"https://images.unsplash.com/photo-{pid}?auto=format&fit=crop&w={w}&q=80"
 # Amazon P-image endpoint returns a 1x1 blank gif for these variant ASINs
 # (audited 2026-12-23: 19 ASINs, 260 image slots). Use the real Amazon-hosted
@@ -150,7 +151,7 @@ def head(title,desc,path,pre,image=None,article=False,extra=None,crumbs=None,noi
     robots='<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'
     artmeta=f'<meta property="article:published_time" content="{DATE}"><meta property="article:modified_time" content="{TODAY}">' if article else ""
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">{robots}{gsc}
+<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">{robots}{gsc}<meta name="p:domain_verify" content="{PINTEREST_VERIFY}">
 <link rel="canonical" href="{canon}"><meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:site_name" content="{BRAND}"><meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{og}"><meta property="og:image:alt" content="{html.escape(title)}">{artmeta}
