@@ -5,7 +5,7 @@ ROOT=os.path.dirname(os.path.abspath(__file__))
 BRAND="Top Formal Wear"; DOMAIN="topformalwear.cyou"; BASE=f"https://{DOMAIN}"
 PINTEREST="https://www.pinterest.com/topformalwear/"; TAG="nidaparveen0b-20"; DATE="2026-12-21"; TODAY=datetime.date.today().isoformat()
 GA_ID=""  # GA4 measurement ID, set only from real GA UI (G-...)
-GSC_META=""  # Search Console HTML-tag verification content, set only from real GSC UI
+GSC_META="njsKqKUABFwRVJIB23rqJAqBkHy4AaJUvp8UyeYj5Y0"  # Search Console HTML-tag verification, GSC UI 2026-12-28
 PINTEREST_VERIFY="a469bc2fb7273795f6e7b714ddb6bd7e"  # Pinterest domain claim for topformalwear.cyou, from Pinterest settings 2026-12-28
 def uns(pid,w=1200): return f"https://images.unsplash.com/photo-{pid}?auto=format&fit=crop&w={w}&q=80"
 # Amazon P-image endpoint returns a 1x1 blank gif for these variant ASINs
